@@ -21,8 +21,9 @@ warning('off');
 %               To set the specific termination condition, see the 'stopcheck' function for details.  
 %               The default termination condition is: ϵ<1e-5 or rum time>400 seconds 
 %% Display
-%   nonzero   ：The number of non-zero elements in each component.
-%   Rel       : The difference in the variable value between two iterations.
+%   nonzero       ：The number of non-zero elements in each component.
+%   nonzero rows  ：The number of non-zero rows in each component.
+%   Rel           : The difference in the variable value between two iterations.
 
 
 
